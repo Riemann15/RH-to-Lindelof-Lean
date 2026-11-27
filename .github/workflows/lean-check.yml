@@ -1,0 +1,42 @@
+name: RH-to-Lindelof verification
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '**.lean'
+      - '*.py'
+      - '*.json'
+      - 'lean-toolchain'
+      - 'lakefile.toml'
+      - '.github/workflows/lean-check.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch dependencies
+        run: |
+          set -o pipefail
+          (lean --version && lake update && lake exe cache get) 2>&1 | tee setup.log
+      - name: Fresh sequential compilation and axiom audit
+        run: lake env python3 verify_release.py
+      - name: Save audit logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lean-verification-diagnostics
+          path: |
+            setup.log
+            lean-check.log
+            lake-manifest.json
+            axiom-audit.json
+            pnt-observed-hashes.json
+          if-no-files-found: warn
