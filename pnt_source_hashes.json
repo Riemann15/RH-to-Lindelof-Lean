@@ -1,0 +1,16 @@
+{
+  "PrimeNumberTheoremAnd/Mathlib/Algebra/Order/Floor/Ring.lean": "dc4f212bf46352e3b9f6f2cd229a7c5b989ad1b92ee600e50cabd6865f19b099",
+  "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Basic.lean": "8ed7ac38eff609c22d0731d514775796bab399f0750b8266193a346895140b24",
+  "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Convex.lean": "cbd07488134f4389cebc237330080094533c6f9e23ccf8c99ff4b7143a3b7fcb",
+  "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean": "7bcc3a0a28498bb0d2c38c47ba170f5a472e5e00ebb9238859872cb692dbd2f4",
+  "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean": "b18e962c9a0abb38c89535e8aa5de75a0ed3336a9b68b018d27b9a6e106ad56e",
+  "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean": "288f20a277b435542df635dc303c283303ece011abbc8dc8f6b68fce566b1aa1",
+  "PrimeNumberTheoremAnd/Mathlib/MeasureTheory/Integral/IntegrableOn.lean": "fc826b689db5e32f2d52d2804c07f3e2662c3b9ef55ced5d6bec3f015e11dac3",
+  "PrimeNumberTheoremAnd/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean": "6ead6e30d72884267697d688078bd646ee3926c546b83937a0a89e8ae91fa20f",
+  "PrimeNumberTheoremAnd/Mathlib/NumberTheory/AbelSummation.lean": "593e0e79704cc8f00422536257d5fc1f0c88258317a0cebf1ae2125e8e295f12",
+  "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZeta.lean": "7b5c22893c06d25a88c9337938b56fc7c6cd81a904bcacc2a32d91eef22de4dd",
+  "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaAbelContinuation.lean": "bea6fcfee6d8789bdf8623c390d031b60d01cc64fa616f56b9400f1d683ef607",
+  "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaAbelKernel.lean": "43c5fb443b577aae47c515cac5c685e569ec7b8271b0214ed94fc1eb308a9de2",
+  "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaConvexity.lean": "eee771e22aa4e6dcd93fc7180e22915afedc70831360a2ace85607b32bd74997",
+  "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaPartialSum.lean": "76f49760e8eb55d3dd7b86bcdc519aeed89e314ec4e5c1415e7a6eb5d000834c"
+}

@@ -1,0 +1,13 @@
+import ZetaAssembly
+
+#check LindelofDisks.threeCircles_proof
+#print axioms LindelofDisks.threeCircles_proof
+#print axioms LindelofDisks.differentiableOn_of_exp_lift
+#print axioms LindelofDisks.critical_ball_simplyConnected
+#print axioms LindelofDisks.normalizedLog_of_RH
+#print axioms LindelofDisks.sublog_eventually
+#print axioms LindelofDisks.sublog_of_log_bounds
+#print axioms LindelofDisks.small_log_of_zeta
+#print axioms LindelofDisks.large_log_of_zeta
+#print LindelofDisks.lindelof_from_RH_and_zeta_bounds
+#print axioms LindelofDisks.lindelof_from_RH_and_zeta_bounds

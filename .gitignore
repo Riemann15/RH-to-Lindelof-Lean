@@ -1,0 +1,11 @@
+.lake/
+__pycache__/
+*.olean
+*.ilean
+lean-check.log
+setup.log
+VerifiedModules/
+PNTOuterPort/
+*.port-sha256
+pnt-observed-hashes.json
+axiom-audit.json

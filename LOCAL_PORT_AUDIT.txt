@@ -1,0 +1,22 @@
+PNT+ pinned commit: e9906138410f8f76ca66b9bc252d0993f3ee348c
+Project toolchain: leanprover/lean4:v4.37.0-rc1
+PASS: PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZeta
+PASS: PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Basic
+PASS: PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Convex
+PASS: PrimeNumberTheoremAnd.Mathlib.MeasureTheory.Integral.IntegrableOn
+PASS: PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+PASS: PrimeNumberTheoremAnd.Mathlib.Algebra.Order.Floor.Ring
+PASS: PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+PASS: PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Pow.Real
+PASS: PrimeNumberTheoremAnd.Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+PASS: PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelKernel
+PASS: PrimeNumberTheoremAnd.Mathlib.NumberTheory.AbelSummation
+PASS: PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaPartialSum
+PASS: PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelContinuation
+PASS: PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaConvexity
+'LindelofDisks.zeta_outer_linear_pnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem LindelofDisks.lindelof_of_riemann_hypothesis : RiemannHypothesis → CriticalLineLindelof :=
+'LindelofDisks.lindelof_of_riemann_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: ZetaOuterPNT
+'LindelofDisks.lindelof_of_riemann_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: TargetAudit

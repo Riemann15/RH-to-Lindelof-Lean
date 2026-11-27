@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite this software and acknowledge Mathlib and PNT+."
+title: "From the Riemann Hypothesis to the Lindelöf Hypothesis: A Lean 4 Formalization via Two-Disk Interpolation"
+type: software
+authors:
+  - family-names: Zeraoulia
+    given-names: Rafik
+version: "7.0"

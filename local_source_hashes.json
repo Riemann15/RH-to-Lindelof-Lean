@@ -1,0 +1,19 @@
+{
+  "AnalyticObligations.lean": "9a1d93bb3f48cd28344b7b7689a5bfc0bd811c0cb75fd9802e84f68630e7fc23",
+  "AuditV3.lean": "9ae3afd13a7aea2d3240ea242e6df7e7bba6adfa2bb5a6958029bcfb8c633a22",
+  "CoreTargetAudit.lean": "ca9338e5f221956f64fd994a7f7b93e4a96ebb21d3a7a37d22599253986f0a4b",
+  "DiskGeometry.lean": "3c1b39329c8c6a724b6ff22489d9e486145b4f7a573641ea6f6760c31c005309",
+  "FirstInterpolation.lean": "fd30d01d0baf17b7e2a94f2b2163392b86db818ea0ad8dcfefcb10e882407585",
+  "Interpolation.lean": "261abb7f711f8ae177bcba020dff3430aefe30e4084efc6bd2e71858775d2e8d",
+  "LindelofCore.lean": "b49304dd083ec3c70d84c228eb79a503389cbb31fce2f6e3a89d7a75c59ee937",
+  "LogBounds.lean": "51f35a62e8fdc8a47c19001951bf54f40bb34e3570b4b4f33a1cdbc41071ead9",
+  "LogBranch.lean": "204564049448d33ad247c45f1106d52168b1cdd916d6f53267702a535246ec50",
+  "TargetAudit.lean": "e5f3c6f8c5b65f8b662e3df8610d9a45febb5f05fbea26f7b7a541ecdd6df53e",
+  "ThreeCirclesProof.lean": "53792036a2e2f0c914943507aae45840c519a8a7de1f088c25c3635560729474",
+  "ZetaAssembly.lean": "c28e927afe2b8d62fcc92a8ed74804cb40df25e9acae7820e5019f37c3aae923",
+  "ZetaOuterPNT.lean": "556daaea6fa1e7d161f088368e54b2d1ecede79027512da57ea8c2997c005042",
+  "ZetaSeriesBounds.lean": "c438d43ea151cac9a0217aefdac60b9ba556a91833b999ceb20b6fd5e7c0c25f",
+  "lake-manifest.json": "8a82a39fc967e010492e3851717a454f4914f9a9b82e7489c2090a6ae489e506",
+  "lakefile.toml": "8c7b59653648bc053a0c7f4494338138aa44ce24e3c354cfba782720a2350be1",
+  "lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7"
+}
